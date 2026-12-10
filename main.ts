@@ -6,6 +6,8 @@
 // The joke is the self-defeating loop: the cure for lateness is itself
 // the reason for being late, and the last phrase ("how not to be late")
 // lands the irony in one breath.
+// "mandatory" does the heavy lifting: it turns a scheduling slip into a bureaucratic trap, so the lateness feels imposed rather than chosen.
+// Irony level: HR scheduled the anti-lateness lesson at the exact hour lateness strikes hardest.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
